@@ -1,0 +1,11 @@
+C:\Users\Instrutor\source\repos\SolutionAlunos\ObjetoTransferencia\bin\Debug\net8.0\ObjetoTransferencia.deps.json
+C:\Users\Instrutor\source\repos\SolutionAlunos\ObjetoTransferencia\bin\Debug\net8.0\ObjetoTransferencia.dll
+C:\Users\Instrutor\source\repos\SolutionAlunos\ObjetoTransferencia\bin\Debug\net8.0\ObjetoTransferencia.pdb
+C:\Users\Instrutor\source\repos\SolutionAlunos\ObjetoTransferencia\obj\Debug\net8.0\ObjetoTransferencia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Instrutor\source\repos\SolutionAlunos\ObjetoTransferencia\obj\Debug\net8.0\ObjetoTransferencia.AssemblyInfoInputs.cache
+C:\Users\Instrutor\source\repos\SolutionAlunos\ObjetoTransferencia\obj\Debug\net8.0\ObjetoTransferencia.AssemblyInfo.cs
+C:\Users\Instrutor\source\repos\SolutionAlunos\ObjetoTransferencia\obj\Debug\net8.0\ObjetoTransferencia.csproj.CoreCompileInputs.cache
+C:\Users\Instrutor\source\repos\SolutionAlunos\ObjetoTransferencia\obj\Debug\net8.0\ObjetoTransferencia.dll
+C:\Users\Instrutor\source\repos\SolutionAlunos\ObjetoTransferencia\obj\Debug\net8.0\refint\ObjetoTransferencia.dll
+C:\Users\Instrutor\source\repos\SolutionAlunos\ObjetoTransferencia\obj\Debug\net8.0\ObjetoTransferencia.pdb
+C:\Users\Instrutor\source\repos\SolutionAlunos\ObjetoTransferencia\obj\Debug\net8.0\ref\ObjetoTransferencia.dll
